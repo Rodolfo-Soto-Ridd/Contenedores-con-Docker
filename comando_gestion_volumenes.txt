@@ -1,0 +1,6 @@
+# Comandos de gestión de volúmenes
+docker volume create mi-volumen     # Crear volumen
+docker volume ls                   # Listar volúmenes
+docker volume inspect mi-volumen   # Inspeccionar volumen
+docker volume rm mi-volumen        # Eliminar volumen
+docker volume prune                # Limpiar volúmenes no usados

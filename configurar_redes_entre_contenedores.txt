@@ -1,0 +1,29 @@
+# Configuración de redes
+version: '3.8'
+
+services:
+  web:
+    build: .
+    networks:
+      - frontend
+      - backend
+
+  api:
+    build: ./api
+    networks:
+      - backend
+      - database
+
+  db:
+    image: postgres:13
+    networks:
+      - database
+
+networks:
+  frontend:
+    driver: bridge
+  backend:
+    driver: bridge
+  database:
+    driver: bridge
+    internal: true  # No expuesto externamente

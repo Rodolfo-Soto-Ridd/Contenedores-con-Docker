@@ -1,0 +1,7 @@
+# Comandos de redes
+docker network create mi-red        # Crear red
+docker network ls                   # Listar redes
+docker network inspect mi-red       # Inspeccionar red
+docker network connect mi-red app   # Conectar contenedor a red
+docker network disconnect mi-red app # Desconectar
+docker network rm mi-red            # Eliminar red

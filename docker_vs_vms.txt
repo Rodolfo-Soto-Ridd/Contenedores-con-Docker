@@ -1,0 +1,10 @@
+# Docker vs VMs
+# VM: Virtualiza hardware completo
+# Docker: Virtualiza solo el sistema operativo
+
+# Ventajas de Docker:
+# - Ligero y rápido
+# - Portabilidad
+# - Escalabilidad
+# - Aislamiento
+# - Versionado de ambientes
